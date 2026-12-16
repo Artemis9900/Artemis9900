@@ -14,6 +14,16 @@ Building **AI agents and the memory systems behind them** — turning agent demo
 | [Ebbinghaus-Forgetting-Curve-Plugin](https://github.com/Artemis9900/Ebbinghaus-Forgetting-Curve-Plugin) | Long-term memory for AI agents based on the Ebbinghaus forgetting curve. Every memory carries strength + retrievability scores; pure SQLite, fully offline, zero token cost. |
 | [Dsh-crossmem-migrate](https://github.com/Artemis9900/Dsh-crossmem-migrate) | Cross-session memory sharing: what you say in session A is known in session B, with privacy boundaries for admin/private chats. |
 
+## 🧩 Muse skills
+
+Reusable skills for Muse, MIT licensed:
+
+| Skill | What it does |
+|---|---|
+| [real-photo-promo-video](https://github.com/Artemis9900/real-photo-promo-video) | School and organization promo videos from real photos and verified facts, never generic AI imagery. |
+| [cloudflare-edgetunnel-setup](https://github.com/Artemis9900/cloudflare-edgetunnel-setup) | Deploy a free VLESS proxy with Cloudflare Pages and edgetunnel, with subscription generation and client import. |
+| [us-apple-id-registration](https://github.com/Artemis9900/us-apple-id-registration) | Register a US-region Apple ID with email and phone verification, two-factor authentication, and no payment method. |
+
 ## 🛠️ Tech stack
 
 `Python` · `JavaScript / TypeScript` · `LLM Agents` · `SQLite` · `Playwright` · `Docker` · `Linux / Cloud VMs`

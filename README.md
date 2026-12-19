@@ -13,6 +13,7 @@ Building **AI agents and the memory systems behind them** — turning agent demo
 |---|---|
 | [Ebbinghaus-Forgetting-Curve-Plugin](https://github.com/Artemis9900/Ebbinghaus-Forgetting-Curve-Plugin) | Long-term memory for AI agents based on the Ebbinghaus forgetting curve. Every memory carries strength + retrievability scores; pure SQLite, fully offline, zero token cost. |
 | [Dsh-crossmem-migrate](https://github.com/Artemis9900/Dsh-crossmem-migrate) | Cross-session memory sharing: what you say in session A is known in session B, with privacy boundaries for admin/private chats. |
+| [cleanarch-fastapi-scaffold](https://github.com/Artemis9900/cleanarch-fastapi-scaffold) | Independent minimal rewrite: CLI that generates a Clean Architecture FastAPI project scaffold. |
 
 ## 🧩 Muse skills
 

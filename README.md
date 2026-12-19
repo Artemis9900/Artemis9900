@@ -14,6 +14,12 @@ Building **AI agents and the memory systems behind them** — turning agent demo
 | [Ebbinghaus-Forgetting-Curve-Plugin](https://github.com/Artemis9900/Ebbinghaus-Forgetting-Curve-Plugin) | Long-term memory for AI agents based on the Ebbinghaus forgetting curve. Every memory carries strength + retrievability scores; pure SQLite, fully offline, zero token cost. |
 | [Dsh-crossmem-migrate](https://github.com/Artemis9900/Dsh-crossmem-migrate) | Cross-session memory sharing: what you say in session A is known in session B, with privacy boundaries for admin/private chats. |
 | [cleanarch-fastapi-scaffold](https://github.com/Artemis9900/cleanarch-fastapi-scaffold) | Independent minimal rewrite: CLI that generates a Clean Architecture FastAPI project scaffold. |
+| [image-meta-scrub](https://github.com/Artemis9900/image-meta-scrub) | Losslessly scrub image metadata in batches with before/after reports and pixel-identical verification. |
+| [cn-encoding-guard](https://github.com/Artemis9900/cn-encoding-guard) | Detect and repair Chinese mojibake and batch-convert files between GBK and UTF-8. |
+| [agent-session-audit](https://github.com/Artemis9900/agent-session-audit) | Audit local AI agent session logs for tool calls, prompt volume, token context usage, and prompt bloat. |
+| [commit-whisper](https://github.com/Artemis9900/commit-whisper) | Generate Conventional Commit messages from staged git diffs with English or Chinese subjects. |
+| [llm-json-guard](https://github.com/Artemis9900/llm-json-guard) | Repair and validate malformed LLM-generated JSON through a small Python library and CLI. |
+| [smart-fdir](https://github.com/Artemis9900/smart-fdir) | Search local files with Chinese filename fuzzy matching and find duplicates by SHA-256. |
 
 ## 🧩 Muse skills
 
@@ -21,9 +27,9 @@ Reusable skills for Muse, MIT licensed:
 
 | Skill | What it does |
 |---|---|
-| [real-photo-promo-video](https://github.com/Artemis9900/real-photo-promo-video) | School and organization promo videos from real photos and verified facts, never generic AI imagery. |
-| [cloudflare-edgetunnel-setup](https://github.com/Artemis9900/cloudflare-edgetunnel-setup) | Deploy a free VLESS proxy with Cloudflare Pages and edgetunnel, with subscription generation and client import. |
-| [us-apple-id-registration](https://github.com/Artemis9900/us-apple-id-registration) | Register a US-region Apple ID with email and phone verification, two-factor authentication, and no payment method. |
+| [real-photo-promo-video](https://github.com/Artemis9900/real-photo-promo-video) | School and organization promo videos with real photos, AI voiceover, and Remotion rendering. |
+| [cloudflare-edgetunnel-setup](https://github.com/Artemis9900/cloudflare-edgetunnel-setup) | Deploy a Cloudflare Worker + KV edgetunnel proxy in minutes. |
+| [us-apple-id-registration](https://github.com/Artemis9900/us-apple-id-registration) | Register a US-region Apple ID with free verification methods. |
 
 ## 🛠️ Tech stack
 

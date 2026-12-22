@@ -38,6 +38,7 @@ Reusable agent skills for Muse, Claude Code, Codex, Cursor and other agents, MIT
 | [real-photo-promo-video](https://github.com/Artemis9900/real-photo-promo-video) | School and organization promo videos with real photos, AI voiceover, and Remotion rendering. |
 | [cloudflare-edgetunnel-setup](https://github.com/Artemis9900/cloudflare-edgetunnel-setup) | Deploy a Cloudflare Worker + KV edgetunnel proxy in minutes. |
 | [us-apple-id-registration](https://github.com/Artemis9900/us-apple-id-registration) | Register a US-region Apple ID with free verification methods. |
+| [ai-tool-video-workflow](https://github.com/Artemis9900/ai-tool-video-workflow) | Daily AI-tool video pipeline: trending topic selection, script/tutorial writing, narrated video production, review-gated publishing. |
 
 ## Tech stack
 

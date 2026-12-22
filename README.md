@@ -29,9 +29,9 @@ Small, tested utilities (125 tests passing across the set):
 | [commit-whisper](https://github.com/Artemis9900/commit-whisper) | Generate Conventional Commit messages from staged git diffs with English or Chinese subjects. |
 | [smart-fdir](https://github.com/Artemis9900/smart-fdir) | Search local files with Chinese filename fuzzy matching and find duplicates by SHA-256. |
 
-## Muse skills
+## Agent skills
 
-Reusable skills for Muse, MIT licensed:
+Reusable agent skills for Muse, Claude Code, Codex, Cursor and other agents, MIT licensed. Install with `npx skills add Artemis9900/<skill>`:
 
 | Skill | What it does |
 |---|---|
